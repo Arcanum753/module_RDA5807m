@@ -167,4 +167,4 @@ web/                          — rda5807m.html, _menu.html, config_rda5807m.jso
 - Даташит: `D:/E_DataSheets/RDA5807M.PDF` (Rev. 1.1)
 
 > Если модуль читается вне дерева ядра (standalone), корневые документы доступны в
-> репозитории ядра avr-fota.
+> репозитории ядра EspModular-Core.
