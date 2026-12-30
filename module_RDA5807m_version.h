@@ -1,5 +1,5 @@
 // Auto-generated version file for module: module_RDA5807m
-// Generated: 2026-11-19 14:37
+// Generated: 2026-12-31 00:32
 // Environment: esp32-rgb
 
 #ifndef MODULE_RDA5807M_VERSION_H
@@ -10,36 +10,36 @@
 // ============================================================
 
 // Числовая версия (для сравнений)
-#define MODULE_RDA5807M_VERSION 3
+#define MODULE_RDA5807M_VERSION 1
 
 // Строковая версия
-#define MODULE_RDA5807M_VERSION_STR "3"
+#define MODULE_RDA5807M_VERSION_STR "1"
 
 // Хэш последнего обработанного коммита кода (без учёта *_version.h)
-#define MODULE_RDA5807M_COMMIT_HASH "21a1253867ea2926bb2a1244a929c3edbe7d75d5"
+#define MODULE_RDA5807M_COMMIT_HASH "edf124f9b0ad4aa8172b684dc3d819513ed8d55e"
 
 // ============================================================
 // ДАТА ПОСЛЕДНЕГО ИЗМЕНЕНИЯ
 // ============================================================
 
 // Дата в формате yyyy.mm.dd hh.mm (как строка)
-#define MODULE_RDA5807M_COMMIT_DATE_STR "2026.11.19 12:14"
+#define MODULE_RDA5807M_COMMIT_DATE_STR "2026.12.31 00:17"
 
 // Компоненты даты (для числовых операций)
 #define MODULE_RDA5807M_COMMIT_YEAR 2026
-#define MODULE_RDA5807M_COMMIT_MONTH 11
-#define MODULE_RDA5807M_COMMIT_DAY 19
-#define MODULE_RDA5807M_COMMIT_HOUR 12
-#define MODULE_RDA5807M_COMMIT_MINUTE 14
+#define MODULE_RDA5807M_COMMIT_MONTH 12
+#define MODULE_RDA5807M_COMMIT_DAY 31
+#define MODULE_RDA5807M_COMMIT_HOUR 0
+#define MODULE_RDA5807M_COMMIT_MINUTE 17
 
 // Полная дата в формате YYYY-MM-DD HH:MM (для отладки)
-#define MODULE_RDA5807M_COMMIT_DATE "2026-11-19 12:14"
+#define MODULE_RDA5807M_COMMIT_DATE "2026-12-31 00:17"
 
 // ============================================================
 // ИНФОРМАЦИЯ О ГЕНЕРАЦИИ
 // ============================================================
 
-#define MODULE_RDA5807M_GENERATED_TIME "2026-11-19 14:37"
-#define MODULE_RDA5807M_GENERATED_TIMESTAMP "20261119_143735"
+#define MODULE_RDA5807M_GENERATED_TIME "2026-12-31 00:32"
+#define MODULE_RDA5807M_GENERATED_TIMESTAMP "20261231_003227"
 
 #endif // MODULE_RDA5807M_VERSION_H
